@@ -1,0 +1,7 @@
+A,B,"A right, B wrong","A wrong, B right",p
+cnn_scratch,mobilenetv2,9,134,1.0236315185842715e-29
+cnn_scratch,mobilenetv2_noaug,6,138,1.0440951024154192e-33
+cnn_scratch,svm_rbf[color+texture],38,119,6.400299082335113e-11
+mobilenetv2,mobilenetv2_noaug,6,13,0.1670684814453125
+mobilenetv2,svm_rbf[color+texture],55,11,3.601449657605633e-08
+mobilenetv2_noaug,svm_rbf[color+texture],58,7,4.2705216207923607e-11

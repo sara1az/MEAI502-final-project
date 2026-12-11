@@ -1,0 +1,20 @@
+{
+  "tpr": 0.9978118161925602,
+  "fpr": 0.04878048780487805,
+  "achieved_arl0": {
+    "M0|ewma": 200.235,
+    "M1|ewma": 199.802,
+    "Oracle|ewma": 199.8755,
+    "M2rate|ewma": 400.38,
+    "M0|shewhart": 250.8175,
+    "M1|shewhart": 292.3745,
+    "Oracle|shewhart": 105.2355,
+    "M2rate|shewhart": 292.3745
+  },
+  "input_thresholds": {
+    "mmd|label": 0.005994751895711225,
+    "mmd|plain": 0.006083108473188486,
+    "ks|label": 0.06458891281847357,
+    "ks|plain": 0.09055158756673336
+  }
+}

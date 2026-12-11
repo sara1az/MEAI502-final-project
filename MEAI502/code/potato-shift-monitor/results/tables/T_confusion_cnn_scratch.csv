@@ -1,0 +1,7 @@
+,Healthy,Dry Rot,Soft Rot,Blackspot Bruising,Common Scab,Other Defect
+true Healthy,116,0,0,3,0,1
+true Dry Rot,0,134,43,18,4,2
+true Soft Rot,0,10,64,7,0,3
+true Blackspot Bruising,0,11,10,95,0,0
+true Common Scab,0,1,0,0,3,4
+true Other Defect,0,2,14,1,14,15

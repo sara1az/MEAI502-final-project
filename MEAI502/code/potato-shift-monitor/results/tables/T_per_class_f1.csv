@@ -1,0 +1,5 @@
+classifier,Healthy,Dry Rot,Soft Rot,Blackspot Bruising,Common Scab,Other Defect
+cnn_scratch,0.983,0.747,0.595,0.792,0.207,0.423
+mobilenetv2,0.996,0.967,0.936,0.978,0.667,0.878
+mobilenetv2_noaug,0.996,0.97,0.959,0.996,0.8,0.915
+svm_rbf[color+texture],0.97,0.897,0.84,0.89,0.0,0.75
